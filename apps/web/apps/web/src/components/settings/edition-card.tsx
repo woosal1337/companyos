@@ -28,9 +28,7 @@ export function EditionCard({ orgId }: { orgId: string }) {
           <CreditCard className="size-4 text-muted-foreground" />
           Plan &amp; licensing
         </CardTitle>
-        <CardDescription>
-          Your edition sets seat limits, bundled AI credits, and which features are available.
-        </CardDescription>
+        <CardDescription>Your edition sets seat limits and available features.</CardDescription>
       </CardHeader>
       <CardContent className="flex flex-col gap-4 pt-5">
         {edition.isPending ? (
@@ -52,10 +50,6 @@ export function EditionCard({ orgId }: { orgId: string }) {
               </Select>
               <span className="text-small text-muted-foreground">
                 {edition.data.billable_seats} / {edition.data.seat_limit.toLocaleString()} seats
-                {edition.data.bot_users > 0
-                  ? ` · +${edition.data.bot_users} agent${edition.data.bot_users === 1 ? "" : "s"} (non-billable)`
-                  : ""}{" "}
-                · {edition.data.ai_credits_per_seat.toLocaleString()} AI credits/seat
               </span>
             </div>
 

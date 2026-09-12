@@ -8,7 +8,6 @@ export interface PlanOption {
   plan: string;
   label: string;
   seat_limit: number;
-  ai_credits_per_seat: number;
 }
 
 export interface Edition {
@@ -16,10 +15,8 @@ export interface Edition {
   label: string;
   seat_limit: number;
   billable_seats: number;
-  bot_users: number;
   over_seat_limit: boolean;
   seats_remaining: number;
-  ai_credits_per_seat: number;
   features: string[];
   available_plans: PlanOption[];
 }

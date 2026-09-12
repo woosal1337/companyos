@@ -38,12 +38,6 @@ export function SeatUsageCard({ orgId }: { orgId: string }) {
                 </span>
                 <span className="text-caption text-muted-foreground">Free (guests)</span>
               </div>
-              <div className="flex flex-col">
-                <span className="text-h2 font-semibold tabular-nums text-foreground">
-                  {seats.data.bot_users}
-                </span>
-                <span className="text-caption text-muted-foreground">Agents (non-billable)</span>
-              </div>
             </div>
             <div className="flex flex-wrap gap-1.5">
               {ROLE_ORDER.filter((role) => (seats.data!.by_role[role] ?? 0) > 0).map((role) => (

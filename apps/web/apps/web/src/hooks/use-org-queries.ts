@@ -323,7 +323,6 @@ export interface SeatUsage {
   billable_seats: number;
   free_seats: number;
   total_members: number;
-  bot_users: number;
   by_role: Record<string, number>;
   billable_roles: string[];
 }
